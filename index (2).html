@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | ภวิศวร์ ธีวราวรกฤต</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&family=Sarabun:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e293b;
+            --accent-color: #38bdf8;
+            --bg-light: #f8fafc;
+            --text-dark: #0f172a;
+            --text-light: #64748b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Kanit', 'Sarabun', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- Header Section --- */
+        header {
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        /* --- Intro Section --- */
+        .intro {
+            background: white;
+            padding: 40px;
+            margin: -40px auto 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            max-width: 800px;
+        }
+
+        .intro h2 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* --- Skills Grid --- */
+        .skills-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .skills-section { grid-template-columns: 1fr; }
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .skill-list li::before {
+            content: "✓";
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* --- Portfolio & Contact --- */
+        .portfolio-box {
+            background: var(--secondary-color);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: var(--secondary-color);
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        .contact-info {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .contact-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .contact-item {
+            font-size: 1.1rem;
+        }
+
+        .contact-item b {
+            color: var(--primary-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>ภวิศวร์ ธีวราวรกฤต</h1>
+            <p>นักเรียน | สนใจฝึกงานด้าน IT / Web / Digital</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="intro">
+            <h2>ยินดีที่ได้รู้จักครับ</h2>
+            <p>ผมเป็นนักเรียนระดับมัธยมที่มีความหลงใหลในโลกเทคโนโลยี มีพื้นฐานการเขียน <b>HTML / CSS</b> และกำลังมองหาโอกาสในการพัฒนาตัวเองในสายงานดิจิทัล ผมเป็นคนขยันเรียนรู้ ทำงานอย่างเป็นระบบ และพร้อมที่จะทุ่มเทเพื่อพัฒนาทักษะจากประสบการณ์การทำงานจริง</p>
+        </section>
+
+        <div class="skills-section">
+            <div class="card">
+                <h3>Hard Skills</h3>
+                <ul class="skill-list">
+                    <li>HTML / CSS</li>
+                    <li>การใช้คอมพิวเตอร์พื้นฐาน</li>
+                    <li>พิมพ์งาน / Google Docs</li>
+                    <li>การสร้างเว็บไซต์เบื้องต้น</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Soft Skills</h3>
+                <ul class="skill-list">
+                    <li>มีความรับผิดชอบสูง</li>
+                    <li>เรียนรู้ไว พร้อมรับสิ่งใหม่</li>
+                    <li>การแก้ไขปัญหาเบื้องต้น</li>
+                    <li>การทำงานร่วมกับผู้อื่น</li>
+                </ul>
+            </div>
+        </div>
+
+        <section class="portfolio-box">
+            <h2>ผลงานที่ผ่านมา</h2>
+            <p>เยี่ยมชมเว็บไซต์ Portfolio ของผมเพื่อดูรายละเอียดโปรเจกต์เพิ่มเติม</p>
+            <a href="https://chefpawitd-wq.github.io/Myportfile/#" target="_blank" class="btn">เปิดชมเว็บไซต์ Portfolio</a>
+        </section>
+
+        <section class="contact-info">
+            <h2>ข้อมูลติดต่อ</h2>
+            <div class="contact-grid">
+                <div class="contact-item"><b>Facebook:</b> Phawisaw Theewaraworakrit</div>
+                <div class="contact-item"><b>Instagram:</b> Phawisaw</div>
+                <div class="contact-item"><b>Tel:</b> 089-305-4998</div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2024 Phawisaw Theewaraworakrit. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
